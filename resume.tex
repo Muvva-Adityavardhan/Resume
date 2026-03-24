@@ -1,0 +1,265 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Modified for single-page fit, unified dark blue links, and Serif typography
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{xcolor} % Upgraded to xcolor for precise custom colors
+\usepackage{verbatim}
+\usepackage{enumitem}
+
+% Define a custom dark blue to ensure all hyperlinks match perfectly
+\definecolor{DarkBlue}{HTML}{00008B} 
+
+% Apply the custom DarkBlue globally to all URLs and links
+\usepackage[colorlinks=true, urlcolor=DarkBlue, linkcolor=DarkBlue]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+% Font and Icon packages
+\usepackage{fontawesome5} % For professional contact icons
+\usepackage{tgpagella} % Serif (for name)
+\usepackage[T1]{fontenc}  
+
+
+\pagestyle{fancy}
+\fancyhf{} % Clear header/footer
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+%--- MARGIN ADJUSTMENTS FOR SINGLE PAGE FIT ---
+% Widened text width and increased text height to pull all content onto one page
+\addtolength{\oddsidemargin}{-0.65in}
+\addtolength{\evensidemargin}{-0.65in}
+\addtolength{\textwidth}{1.3in}
+\addtolength{\topmargin}{-0.75in}
+\addtolength{\textheight}{1.5in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+%--- SECTION FORMATTING --- CHANGE THE FONT SIZE OF HEADINGS
+% Tightened spacing around section headers to save vertical space
+\titleformat{\section}{
+  \vspace{-6pt}\scshape\raggedright\fontsize{13}{16}\selectfont
+}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
+
+
+
+
+
+\pdfgentounicode=1
+
+%--- CUSTOM LIST COMMANDS ---
+\newcommand{\resumeItem}[1]{
+  \item\normalsize{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+% Standardized subheading: Title & Date (top), Subtitle & Location (bottom)
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\normalsize#2} \\
+      \textit{\normalsize#3} & \textit{\normalsize #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \normalsize#1 & \textbf{\normalsize#2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+% Tightened list margins to save vertical space
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{-2pt}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-6pt}}
+
+
+
+
+
+
+
+
+
+
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%-----------HEADING-----------
+\begin{center}
+    \textbf{\Huge MUVVA ADITYAVARDHAN} \\ \vspace{5pt}
+    \normalsize 
+    \faPhone \hspace{2pt} \href{tel:+919391724843}
+    {{(+91)9391724843}} \hspace{8pt} 
+    \faEnvelope \hspace{2pt} \href{mailto:muvva.adityavardhan@gmail.com}{{muvva.adityavardhan@gmail.com}} \hspace{8pt} 
+    \faLinkedin \hspace{2pt} \href{https://www.linkedin.com/in/madityavardhan}{{linkedin.com/in/madityavardhan}} \\ \vspace{2pt}
+    \faGithub \hspace{2pt} \href{https://github.com/Muvva-Adityavardhan}
+    {{github.com/Muvva-Adityavardhan}}
+\end{center}
+
+
+{\large
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Gokaraju Rangaraju Institute of Engineering and Technology}{Nov 2022 -- Present}
+      {B.Tech in Computer Science and Engineering - 9.64 CGPA}{Hyderabad, IN}
+      % \resumeItemListStart
+      %   \resumeItem{CGPA: 9.64/10 up to 7th Semester (currently pursuing final Semester)}
+      %   \resumeItem{Year of Graduation: 2026}
+      % \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+
+
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {AI Research Internship | \normalfont{\href{https://drive.google.com/file/d/12zZQYKOmc8w9xWXfXL3qIvc5sRX96b5u/view?usp=sharing}{\textit{Certificate}}}}{Feb 2025 -- April 2025}
+      {ISRO NRSC}{Hyderabad, IN}
+      \resumeItemListStart
+        \resumeItem{Developed a \textbf{Transformer-based sequence-to-sequence model} to forecast \textbf{3-month 2m air temperature trends} across 10 climatically diverse regions in India using ERA5 reanalysis data.}
+        \resumeItem{Designed a \textbf{sliding window time-series pipeline} to leverage past 3 months of multi-parameter weather data (9 features) for predicting the next 3 months, enabling seasonal forecasting.}
+        \resumeItem{Achieved reliable long-horizon forecasting performance with \textbf{RMSE $\sim$1.5–3.0 K} and \textbf{correlation up to 0.80}, demonstrating strong generalization across diverse climatic zones.}
+        \resumeItem{Built an \textbf{optimized end-to-end data pipeline} including preprocessing, normalization, and TensorFlow-based model training under CPU-only constraints.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+
+
+
+
+
+
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \normalsize{\item{
+     \textbf{Languages \& Databases}{: Python, Java, JavaScript, HTML/CSS, SQL, MongoDB, Redis} \\
+    \textbf{AI \& Backend Frameworks}{: Spring Boot, React, FastAPI, Firebase} \\
+    \textbf{Cloud \& DevOps}{: AWS, GCP, Docker, Git} \\
+    \textbf{Systems \& Architectures}{: System Design, RESTful APIs} \\
+    \textbf{Core CS Concepts}{: Data Structures \& Algorithms, Object-Oriented Programming (OOP), Agile, JWT Authentication}
+    }}
+ \end{itemize}
+
+
+
+
+ 
+
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+    % Project 1
+      \resumeSubheading
+          {Smart Nutrition Analyzer for Personalized Guidance and Food Label Transparency}{}
+          {\href{https://github.com/Muvva-Adityavardhan/Smart-Nutrition-Analyzer}{\textit{View in GitHub}} | \textit{React Native, Firebase, FastAPI, Google-genai, PyTorch}}{}
+          \resumeItemListStart
+            \resumeItem{Built a mobile app using React Native that scans food packaging via \textbf{Google ML Kit OCR} and \textbf{Google's Gemini API} to extract nutritional data and flag allergens.}
+            \resumeItem{Developed a personalized dietary recommendation engine using \textbf{Reinforcement Learning (Deep Q-Networks)} tailored to user health profiles and the Indian Nutrient Databank.}
+            \resumeItem{Integrated \textbf{Firebase (Firestore and Authentication)} for secure user logins and real-time tracking of daily food intake.}
+            \resumeItem{\textbf{Analyzed RL performance}, where UCB excelled in goal-oriented scenarios, while DQN demonstrated better adaptability in complex and dynamic contexts.}
+          \resumeItemListEnd
+      
+      % Project 2
+      \resumeSubheading
+          {AI-Powered Geospatial Analysis for Environmental Transformations}{}
+          {\href{https://github.com/Muvva-Adityavardhan/AI-Powered-Geospatial-Analytics-For-Environmental-Transformations}{\textit{View in GitHub}} | \textit{Python, Streamlit, Google Earth Engine, Geemap, Google-genai, Plotly }}{}
+          \resumeItemListStart
+            \resumeItem{Developed an \textbf{AI-driven platform} to analyze environmental changes across India (2015–2025) using natural language queries.}
+            \resumeItem{Integrated \textbf{LLMs (Mistral for data retrieval, Gemini for report generation)} with \textbf{Google Earth Engine} for scalable geospatial analysis.}
+            \resumeItem{Processed \textbf{Sentinel-2 and Dynamic World} datasets to compute ecological indices (NDVI, NBR, EVI, MNDWI) and perform land cover classification.}
+            \resumeItem{Interactive insights through geospatial maps and visualizations using \textbf{Geemap and Streamlit}.}
+          \resumeItemListEnd
+
+      % % Project 3
+      % \resumeSubheading
+      %     {Forest Fire Prediction using ML}{}
+      %     {\href{https://github.com/Muvva-Adityavardhan/Forest-Fire-Prediction}{\textit{View in GitHub}}}{}
+      %     \resumeItemListStart
+      %       \resumeItem{Developed a ML model using Random Forest Classifier to predict forest fire occurrences using Indian region dataset.}
+      %       \resumeItem{Achieved 99.8\% accuracy.}
+      %     \resumeItemListEnd
+          
+    \resumeSubHeadingListEnd
+
+
+
+
+
+%-----------CERTIFICATIONS-----------
+\section{Certifications}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{AWS Cloud Virtual Internship}{}%
+{\href{https://drive.google.com/file/d/1e80A6_dcu1EpjDl3_oixAe1jZ0Uv0vP-/view?usp=sharing}{Cloud Foundations} \,|\, 
+\href{https://drive.google.com/file/d/1RlLAyQWuArU5u26lDX3BDECr2PFkw0JH/view?usp=sharing}{Cloud Architecting}}{}
+
+\resumeSubheading
+{Cisco Certified Network Associate (CCNA)}{}%
+{\href{https://www.credly.com/badges/ea579639-261e-4be9-89ec-5c354fa4cd2a/public_url}{Introduction to Networks}}{}
+
+\resumeSubHeadingListEnd
+
+
+
+
+%-----------VOLUNTEERING EXPERIENCE-----------
+\section{Volunteering Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{Advisor \,|\, Secretary \,|\, Management Member}{Dec 2023 -- Present}
+{ISTE (Indian Society for Technical Education) GRIET}{Hyderabad, IN}
+\resumeItemListStart
+\resumeItem{Coordinated technical events such as CRE-AI-TIVITY, promoting applied AI learning through hands-on challenges and problem-solving.}
+\resumeItem{As Secretary, led event planning, mentored junior members, and streamlined club operations to improve collaboration and execution.}
+\resumeItem{Currently serving as Advisor, guiding core team members and supporting strategic planning for technical initiatives.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+
+
+%-------------------------------------------
+
+}
+\end{document}
+
